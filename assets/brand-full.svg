@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 205" role="img" aria-label="Clear Classroom">
+    <!-- Matcha outer C -->
+    <path d="M206.12 41.33 A48 48 0 1 0 206.12 112.67"
+          fill="none" stroke="#8E9546" stroke-width="17" stroke-linecap="round"/>
+
+    <!-- Strawberry inner C -->
+    <path d="M189.39 59.91 A23 23 0 1 0 189.39 94.09"
+          fill="none" stroke="#F1B4AF" stroke-width="17" stroke-linecap="round"/>
+
+    <!-- Daisy -->
+    <g fill="#E9E29B">
+        <ellipse cx="232" cy="17" rx="5.5" ry="9" transform="rotate(0 232 29)"/>
+        <ellipse cx="232" cy="17" rx="5.5" ry="9" transform="rotate(72 232 29)"/>
+        <ellipse cx="232" cy="17" rx="5.5" ry="9" transform="rotate(144 232 29)"/>
+        <ellipse cx="232" cy="17" rx="5.5" ry="9" transform="rotate(216 232 29)"/>
+        <ellipse cx="232" cy="17" rx="5.5" ry="9" transform="rotate(288 232 29)"/>
+    </g>
+    <circle cx="232" cy="29" r="6" fill="#8E9546"/>
+
+    <!-- Wordmark and tagline -->
+    <text x="180" y="161" text-anchor="middle" font-family="Georgia, serif" font-size="32" font-weight="bold" fill="#62683F">clear classroom.</text>
+    <text x="180" y="184" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" letter-spacing="2" fill="#62683F">LESS CLUTTER. MORE CLASSROOM.</text>
+</svg>
