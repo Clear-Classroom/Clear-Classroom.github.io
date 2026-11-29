@@ -1,26 +1,26 @@
 
 <svg xmlns="http://www.w3.org/2000/svg"
-     viewBox="0 0 140 140"
+     viewBox="0 -10 160 160"
      role="img"
      aria-label="Clear Classroom logo">
 
   <!-- Matcha outer C -->
-  <path d="M 102.12 34.33
-           A 48 48 0 1 0 102.12 105.67"
+  <path d="M102.12 34.33
+           A48 48 0 1 0 102.12 105.67"
         fill="none"
         stroke="#8E9546"
         stroke-width="17"
         stroke-linecap="round"/>
 
   <!-- Strawberry inner C -->
-  <path d="M 85.39 52.91
-           A 23 23 0 1 0 85.39 87.09"
+  <path d="M85.39 52.91
+           A23 23 0 1 0 85.39 87.09"
         fill="none"
         stroke="#F1B4AF"
         stroke-width="17"
         stroke-linecap="round"/>
 
-  <!-- Little daisy -->
+  <!-- Daisy -->
   <g fill="#E9E29B">
     <ellipse cx="128" cy="10" rx="5.5" ry="9"/>
     <ellipse cx="128" cy="10" rx="5.5" ry="9"
