@@ -1,0 +1,11 @@
+<header>
+            <div class="wrap bar">
+                <a class="brand" href="{{ '/index.html' | relative_url }}"{% if page.url == '/index.html' %} aria-current="page"{% endif %}><img alt="" src="{{ '/assets/brand.svg' | relative_url }}"/>clear classroom.</a>
+                <nav aria-label="Main navigation">
+                    <a href="{{ '/index.html' | relative_url }}"{% if page.url == '/index.html' %} aria-current="page"{% endif %}>Home</a>
+                    <a href="{{ '/apps/index.html' | relative_url }}"{% if page.url == '/apps/index.html' %} aria-current="page"{% endif %}>Our apps</a>
+                    <a href="{{ '/about/index.html' | relative_url }}"{% if page.url == '/about/index.html' %} aria-current="page"{% endif %}>About</a>
+                    <a href="{{ '/support/index.html' | relative_url }}"{% if page.url == '/support/index.html' %} aria-current="page"{% endif %}>Support</a>
+                </nav>
+            </div>
+        </header>

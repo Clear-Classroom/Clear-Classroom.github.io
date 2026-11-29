@@ -1,66 +1,30 @@
-<!doctype html>
-<html lang="en">
-    <head>
-        <meta charset="utf-8"/>
-        <meta content="width=device-width, initial-scale=1" name="viewport"/>
-        <meta content="Clear Classroom: thoughtful tools for teachers." name="description"/>
-        <title>Classroom Librarian · Privacy policy | Clear Classroom</title>
-        <link href="../assets/style.css" rel="stylesheet"/>
-        <link href="../assets/dewey.png" rel="icon"/>
-    </head>
-    <body>
-        <a class="skip" href="#main">Skip to content</a>
-        <!-- Site navigation -->
-        <header>
-            <div class="wrap bar">
-                <a class="brand" href="../index.html"><img alt="" src="../assets/brand.svg"/>clear classroom.</a>
-                <nav aria-label="Main navigation">
-                    <a href="../index.html">Home</a>
-                    <a href="../apps/index.html">Our apps</a>
-                    <a href="../about/index.html">About</a>
-                    <a href="../support/index.html">Support</a>
-                </nav>
-            </div>
-        </header>
-        <!-- Page content -->
-        <main class="wrap" id="main">
-            <nav aria-label="Classroom Librarian navigation" class="subnav">
-                <a href="index.html">Overview</a>
-                <a href="features.html">Features</a>
-                <a href="getting-started.html">Getting started</a>
-                <a aria-current="page" href="privacy.html">Privacy</a>
-                <a href="release-notes.html">Release notes</a>
-            </nav>
-            <span class="eyebrow">PRE-LAUNCH DRAFT · NOT FINAL</span>
-            <h1>Privacy policy</h1>
-            <p>This draft describes the intended behavior of Classroom Librarian and must be reviewed against the final release before publication.</p>
-            <h2>Information in your library</h2>
-            <p>The app is designed to store teacher account information, book records, student records, borrowing history, reading groups, assessments and preferences locally on your computer.</p>
-            <h2>How information is used</h2>
-            <p>Library records support cataloging, circulation and reading instruction. Teachers should enter only information authorized by their school or district.</p>
-            <h2>Storage and protection</h2>
-            <p>The app uses encrypted database storage and protected backup options. Exported files may contain readable information. Keep exports, backups, passwords and recovery information secure.</p>
-            <h2>Online services</h2>
-            <p>Book metadata lookup may send ISBNs, titles or author search terms to external book information services. Microsoft Store purchases are handled by Microsoft under its own policies. The final policy must identify the actual external services and information transmitted.</p>
-            <h2>Retention and deletion</h2>
-            <p>Teachers can manage local records and use the app’s data removal tools. Copies saved elsewhere, including exports and backups, must be managed separately. Deletion is not a guarantee of forensic erasure.</p>
-            <h2>Website</h2>
-            <p>This website uses static pages hosted by GitHub Pages. It includes no custom analytics, contact forms or tracking scripts. Hosting providers may process technical request information.</p>
-            <h2>Contact and policy updates</h2>
-            <p>A privacy contact address and effective date will be added before release.</p>
-        </main>
-        <!-- Site footer -->
-        <footer>
-            <div class="wrap">
-                <strong>clear classroom.</strong>
-                <p>Less clutter. More classroom.</p>
-                <div class="footer-links">
-                    <a href="../apps/index.html">Our apps</a>
-                    <a href="../support/index.html">Support</a>
-                    <a href="../librarian/privacy.html">Classroom Librarian privacy</a>
-                </div>
-                <p>© 2026 Clear Classroom</p>
-            </div>
-        </footer>
-    </body>
-</html>
+---
+layout: default
+title: Classroom Librarian · Privacy policy
+description: 'Classroom Librarian: Privacy policy. Classroom library tools for Windows.'
+product: librarian
+icon: /assets/dewey.png
+---
+
+<span class="eyebrow">PRE-RELEASE PRIVACY NOTICE</span>
+<h1>Privacy policy</h1>
+<p>Last updated: November 29, 2026. This notice describes the current pre-release design of Classroom Librarian for Windows, provided by Clear Classroom. It will be reviewed against the final release before taking effect.</p>
+<h2>Information stored on your computer</h2>
+<p>Classroom Librarian stores teacher account and profile information, book and copy records, student names and identifiers, borrowing history, reading groups, assessments, notes and preferences as entered or imported by the teacher. These records are used to manage the classroom library and support reading instruction.</p>
+<h2>Student privacy and school responsibilities</h2>
+<p>The application is intended for educator-managed use, including supervised Student Mode. Teachers and schools should enter only information they are authorized to use, follow their own student privacy requirements and restrict access to authorized users. Local storage does not by itself establish compliance with any particular law or school policy.</p>
+<h2>Storage and security</h2>
+<p>The current release candidate encrypts the library database using SQLCipher-compatible encryption and protects its key using Windows data protection. Teacher sign-in and Student Mode controls help limit access. Protected backups are available, including password-protected transfer backups. These safeguards do not guarantee absolute security. Exports may be readable without a password; protect them and any printed records separately.</p>
+<h2>Online book lookup and covers</h2>
+<p>When you use online book lookup, ISBNs or book title and author search terms may be sent to Open Library or Google Books. Displaying remote book covers may also contact external image hosts. These services may receive technical request information, such as IP addresses. Do not enter student information in book searches. Core library management uses local storage.</p>
+<p>See the <a href="https://archive.org/about/terms.php">Internet Archive terms and privacy policy</a> and <a href="https://policies.google.com/privacy">Google privacy policy</a> for information about those providers.</p>
+<h2>Microsoft Store</h2>
+<p>Microsoft handles Store purchases, downloads and related account information under its own <a href="https://privacy.microsoft.com/privacystatement">privacy statement</a>.</p>
+<h2>Support correspondence</h2>
+<p>If you email Clear Classroom, we receive your email address, message and any attachments you choose to send. We use these to respond to inquiries and troubleshoot issues. Our support mailbox is hosted by Microsoft Outlook. Please do not send student records, passwords, recovery keys or database files.</p>
+<h2>Retention, access and deletion</h2>
+<p>Local records remain under the teacher’s control. The app provides record management and local data removal tools. Backups, exports and other copies saved elsewhere must be managed separately. Deletion does not guarantee forensic erasure. For questions about student records, contact the responsible educator or school. For access or deletion requests concerning support correspondence, contact Clear Classroom.</p>
+<h2>Website</h2>
+<p>This static website is hosted by GitHub Pages and contains no custom analytics, contact forms or tracking scripts. GitHub may process technical request information as described in its <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a>.</p>
+<h2>Contact and policy updates</h2>
+<p>For privacy questions or requests, email <a href="mailto:{{ site.support_email }}">{{ site.support_email }}</a>. Changes to this notice will be published on this page.</p>
